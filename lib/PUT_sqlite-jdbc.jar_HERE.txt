@@ -1,0 +1,1 @@
+Put sqlite-jdbc.jar in this folder (see README, 'Database setup').
